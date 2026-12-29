@@ -1,0 +1,8 @@
+# Transaction data — never tracked in git, backed up manually
+transactions-*.csv
+
+# Receipts — never tracked in git, backed up manually
+receipts/
+
+# OS files
+.DS_Store
