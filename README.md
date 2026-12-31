@@ -1,8 +1,7 @@
 # HSA Out-of-Pocket Tracker
 
 A durable, system-independent way to track HSA-eligible out-of-pocket medical
-expenses for long-term reimbursement. Designed to last 15+ years and work
-without any specific software, AI, or cloud service.
+expenses for long-term reimbursement. Works without any specific software, AI, or cloud service.
 
 ## Who This Is For
 
